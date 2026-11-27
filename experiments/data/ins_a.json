@@ -1,0 +1,402 @@
+{
+ "model": "gemini-3.1-flash-lite",
+ "rows": [
+  {
+   "dish": "rice",
+   "text": "200 g of cooked white rice",
+   "valid": true,
+   "protein_g": 4,
+   "fat_g": 0,
+   "carbs_g": 56,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing white rice is a quick way to refuel your energy levels after activity"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add a source of protein like grilled chicken or tofu to make this a more balanced meal"
+    }
+   ]
+  },
+  {
+   "dish": "chicken",
+   "text": "150 g of roasted chicken breast without skin",
+   "valid": true,
+   "protein_g": 46,
+   "fat_g": 5,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing lean protein like roasted chicken is a fantastic way to support muscle health and keep you full"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add a side of roasted sweet potatoes or quinoa next time to include fiber-rich carbs for sustained energy"
+    }
+   ]
+  },
+  {
+   "dish": "banana",
+   "text": "120 g banana",
+   "valid": true,
+   "protein_g": 1,
+   "fat_g": 0,
+   "carbs_g": 27,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing a banana is a great way to get natural energy and fiber in a convenient package"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your banana with a tablespoon of almond butter next time to add healthy fats and protein for lasting energy"
+    }
+   ]
+  },
+  {
+   "dish": "apple",
+   "text": "180 g apple with skin",
+   "valid": true,
+   "protein_g": 1,
+   "fat_g": 0,
+   "carbs_g": 25,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing a whole fruit like an apple is a fantastic way to get natural fiber and vitamins"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your apple with a tablespoon of almond butter next time to add healthy fats and protein for lasting energy"
+    }
+   ]
+  },
+  {
+   "dish": "egg",
+   "text": "2 hard-boiled eggs, 100 g",
+   "valid": true,
+   "protein_g": 13,
+   "fat_g": 11,
+   "carbs_g": 1,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Hard-boiled eggs are a fantastic source of high-quality protein to keep you feeling full and focused"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add a side of sliced cucumber or bell peppers next time to include some hydrating fiber in your snack"
+    }
+   ]
+  },
+  {
+   "dish": "oatmeal",
+   "text": "250 g of oatmeal porridge cooked with water",
+   "valid": true,
+   "protein_g": 6,
+   "fat_g": 2,
+   "carbs_g": 34,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Oatmeal is a fantastic source of fiber that helps keep your energy levels steady throughout the morning"
+    },
+    {
+     "type": "suggestion",
+     "body": "Stir in a scoop of protein powder or some hemp seeds to make this meal more filling and muscle-friendly"
+    }
+   ]
+  },
+  {
+   "dish": "milk",
+   "text": "250 g of whole milk",
+   "valid": true,
+   "protein_g": 8,
+   "fat_g": 8,
+   "carbs_g": 12,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Whole milk is a great source of protein and calcium to support your bone health"
+    },
+    {
+     "type": "suggestion",
+     "body": "Try adding a scoop of whey protein or chia seeds to your milk for an extra nutrient boost"
+    }
+   ]
+  },
+  {
+   "dish": "salmon",
+   "text": "150 g of baked Atlantic salmon",
+   "valid": true,
+   "protein_g": 30,
+   "fat_g": 20,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing salmon is a fantastic way to get high-quality protein and healthy omega-3 fats into your day"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add a side of roasted asparagus or quinoa next time to include fiber and complex carbs for a complete meal"
+    }
+   ]
+  },
+  {
+   "dish": "broccoli",
+   "text": "150 g of boiled broccoli",
+   "valid": true,
+   "protein_g": 4,
+   "fat_g": 0,
+   "carbs_g": 10,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing nutrient-dense vegetables like broccoli is a fantastic way to fuel your body with fiber and vitamins"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add a source of healthy fat like sliced avocado or olive oil to help your body absorb the nutrients better"
+    }
+   ]
+  },
+  {
+   "dish": "bread",
+   "text": "60 g of white bread",
+   "valid": true,
+   "protein_g": 5,
+   "fat_g": 2,
+   "carbs_g": 30,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing a simple portion of bread is a great way to manage your carbohydrate intake for the day"
+    },
+    {
+     "type": "suggestion",
+     "body": "Try topping your bread with almond butter or a slice of turkey to add protein and fiber for better satiety"
+    }
+   ]
+  },
+  {
+   "dish": "potato",
+   "text": "200 g of baked potato with skin",
+   "valid": true,
+   "protein_g": 4,
+   "fat_g": 0,
+   "carbs_g": 42,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing a whole food like a baked potato is a great way to get fiber and steady energy"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add some Greek yogurt or black beans on top next time to boost the protein content of your meal"
+    }
+   ]
+  },
+  {
+   "dish": "pasta",
+   "text": "200 g of cooked pasta",
+   "valid": true,
+   "protein_g": 10,
+   "fat_g": 2,
+   "carbs_g": 50,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Pasta is a reliable source of energy to fuel your daily activities and movement"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add lean protein like grilled chicken or lentils to your pasta to keep your energy levels stable longer"
+    }
+   ]
+  },
+  {
+   "dish": "cheddar",
+   "text": "40 g of cheddar cheese",
+   "valid": true,
+   "protein_g": 10,
+   "fat_g": 13,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Cheddar cheese is a great source of protein and calcium to support your body throughout the day"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your cheese with apple slices or whole grain crackers next time for added fiber and crunch"
+    }
+   ]
+  },
+  {
+   "dish": "almonds",
+   "text": "30 g of almonds",
+   "valid": true,
+   "protein_g": 6,
+   "fat_g": 15,
+   "carbs_g": 6,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Almonds are a fantastic source of healthy fats and fiber to keep you satisfied between meals"
+    },
+    {
+     "type": "suggestion",
+     "body": "Try pairing these with a piece of fruit like an apple or pear to add volume and extra nutrients to your snack"
+    }
+   ]
+  },
+  {
+   "dish": "avocado",
+   "text": "150 g of raw avocado",
+   "valid": true,
+   "protein_g": 3,
+   "fat_g": 22,
+   "carbs_g": 13,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Avocado is a fantastic source of healthy fats that support your heart and keep you feeling satisfied"
+    },
+    {
+     "type": "suggestion",
+     "body": "Try adding a hard-boiled egg or some smoked salmon on top to turn this into a protein-rich snack"
+    }
+   ]
+  },
+  {
+   "dish": "beef",
+   "text": "150 g of pan-broiled ground beef patty, 85% lean",
+   "valid": true,
+   "protein_g": 38,
+   "fat_g": 23,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing a high-protein base like ground beef is excellent for supporting your muscle health and satiety"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add a side of roasted sweet potatoes or a large spinach salad to include fiber and vitamins in your meal"
+    }
+   ]
+  },
+  {
+   "dish": "yogurt",
+   "text": "170 g of plain nonfat Greek yogurt",
+   "valid": true,
+   "protein_g": 17,
+   "fat_g": 0,
+   "carbs_g": 6,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing nonfat Greek yogurt is a fantastic way to get a high protein boost while keeping your calories low"
+    },
+    {
+     "type": "suggestion",
+     "body": "Try adding some fresh berries or a tablespoon of chia seeds to increase your fiber intake for the day"
+    }
+   ]
+  },
+  {
+   "dish": "olive_oil",
+   "text": "14 g of olive oil",
+   "valid": true,
+   "protein_g": 0,
+   "fat_g": 14,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Using healthy fats like olive oil is a great way to support heart health and nutrient absorption"
+    },
+    {
+     "type": "suggestion",
+     "body": "Try drizzling this over a large bowl of mixed greens or roasted vegetables to add flavor and satiety"
+    }
+   ]
+  },
+  {
+   "dish": "pizza",
+   "text": "1 slice of cheese pizza, 107 g",
+   "valid": true,
+   "protein_g": 12,
+   "fat_g": 12,
+   "carbs_g": 30,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Enjoying a slice of pizza is a great way to satisfy a craving while staying within your goals"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your next slice with a side salad or some roasted vegetables to add fiber and volume to your meal"
+    }
+   ]
+  },
+  {
+   "dish": "fries",
+   "text": "117 g of french fries",
+   "valid": true,
+   "protein_g": 4,
+   "fat_g": 17,
+   "carbs_g": 47,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Enjoying a classic side like fries is a great way to satisfy a craving while staying mindful of your portion size"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your next serving of fries with a lean protein like grilled chicken or a turkey burger to balance your meal"
+    }
+   ]
+  },
+  {
+   "dish": "water_low_kcal",
+   "text": "a cup of black coffee, 240 g",
+   "valid": true,
+   "protein_g": 0,
+   "fat_g": 0,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Black coffee is a great zero-calorie way to stay hydrated and alert throughout your morning"
+    }
+   ]
+  },
+  {
+   "dish": "lettuce_low_kcal",
+   "text": "30 g of lettuce",
+   "valid": true,
+   "protein_g": 0,
+   "fat_g": 0,
+   "carbs_g": 1,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Choosing fresh greens like lettuce is a fantastic way to add volume and nutrients to your day without extra calories"
+    }
+   ]
+  },
+  {
+   "dish": "nonfood",
+   "text": "The meeting is at 3pm",
+   "valid": false,
+   "protein_g": 0,
+   "fat_g": 0,
+   "carbs_g": 0,
+   "insights": []
+  }
+ ]
+}

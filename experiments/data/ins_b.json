@@ -1,0 +1,402 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "rows": [
+  {
+   "dish": "rice",
+   "text": "200 g of cooked white rice",
+   "valid": true,
+   "protein_g": 4,
+   "fat_g": 0,
+   "carbs_g": 56,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "cooked white rice provides a quick and easily digestible source of energy for your day"
+    },
+    {
+     "type": "suggestion",
+     "body": "mix in some black beans and grilled chicken next time to add protein and balance the meal"
+    }
+   ]
+  },
+  {
+   "dish": "chicken",
+   "text": "150 g of roasted chicken breast without skin",
+   "valid": true,
+   "protein_g": 45,
+   "fat_g": 3,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "You chose a lean protein source that helps your muscles recover and keeps you full"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add roasted sweet potatoes or quinoa on the side to include complex carbs for lasting energy"
+    }
+   ]
+  },
+  {
+   "dish": "banana",
+   "text": "120 g banana",
+   "valid": true,
+   "protein_g": 1,
+   "fat_g": 0,
+   "carbs_g": 27,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "A banana is a great source of natural energy and potassium for your active day"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your banana with almond butter or Greek yogurt next time to add protein and healthy fats"
+    }
+   ]
+  },
+  {
+   "dish": "apple",
+   "text": "180 g apple with skin",
+   "valid": true,
+   "protein_g": 1,
+   "fat_g": 0,
+   "carbs_g": 25,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "eating an apple with the skin gives you valuable fiber for steady energy and good digestion"
+    },
+    {
+     "type": "suggestion",
+     "body": "pair your next apple with a spoonful of peanut butter or a slice of cheddar cheese for protein"
+    }
+   ]
+  },
+  {
+   "dish": "egg",
+   "text": "2 hard-boiled eggs, 100 g",
+   "valid": true,
+   "protein_g": 13,
+   "fat_g": 11,
+   "carbs_g": 1,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "two hard-boiled eggs give you a steady protein boost to keep your focus sharp"
+    },
+    {
+     "type": "suggestion",
+     "body": "add a slice of whole-grain toast and avocado next time for complex carbs and fiber"
+    }
+   ]
+  },
+  {
+   "dish": "oatmeal",
+   "text": "250 g of oatmeal porridge cooked with water",
+   "valid": true,
+   "protein_g": 6,
+   "fat_g": 3,
+   "carbs_g": 35,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Starting your day with oatmeal gives you sustained energy and fiber for a strong morning"
+    },
+    {
+     "type": "suggestion",
+     "body": "Stir in a scoop of protein powder or top with chia seeds next time to boost your protein intake"
+    }
+   ]
+  },
+  {
+   "dish": "milk",
+   "text": "250 g of whole milk",
+   "valid": true,
+   "protein_g": 8,
+   "fat_g": 8,
+   "carbs_g": 12,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Whole milk is a great source of natural protein and calcium for strong bones"
+    },
+    {
+     "type": "suggestion",
+     "body": "Blend it with frozen berries and chia seeds next time for a nutrient-packed smoothie"
+    }
+   ]
+  },
+  {
+   "dish": "salmon",
+   "text": "150 g of baked Atlantic salmon",
+   "valid": true,
+   "protein_g": 30,
+   "fat_g": 20,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "enjoying baked salmon gives you high quality protein and healthy fats to support your energy levels"
+    },
+    {
+     "type": "suggestion",
+     "body": "add a side of roasted sweet potatoes and asparagus next time to bring in complex carbs and fiber"
+    }
+   ]
+  },
+  {
+   "dish": "broccoli",
+   "text": "150 g of boiled broccoli",
+   "valid": true,
+   "protein_g": 4,
+   "fat_g": 0,
+   "carbs_g": 10,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Boiled broccoli provides essential fiber and nutrients to support your daily wellness goals"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add a side of grilled chicken or quinoa next time to turn this into a filling meal"
+    }
+   ]
+  },
+  {
+   "dish": "bread",
+   "text": "60 g of white bread",
+   "valid": true,
+   "protein_g": 5,
+   "fat_g": 2,
+   "carbs_g": 29,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "White bread gives you a fast and simple source of energy for your day"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your toast with peanut butter or eggs next time to add staying power"
+    }
+   ]
+  },
+  {
+   "dish": "potato",
+   "text": "200 g of baked potato with skin",
+   "valid": true,
+   "protein_g": 5,
+   "fat_g": 0,
+   "carbs_g": 42,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Potatoes provide steady carbohydrates that keep your energy levels stable and consistent"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add a scoop of cottage cheese or Greek yogurt on top for extra protein and creaminess"
+    }
+   ]
+  },
+  {
+   "dish": "pasta",
+   "text": "200 g of cooked pasta",
+   "valid": true,
+   "protein_g": 6,
+   "fat_g": 2,
+   "carbs_g": 50,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "pasta provides a reliable source of quick energy to power through your day"
+    },
+    {
+     "type": "suggestion",
+     "body": "mix in grilled chicken and spinach to add lean protein and fiber next time"
+    }
+   ]
+  },
+  {
+   "dish": "cheddar",
+   "text": "40 g of cheddar cheese",
+   "valid": true,
+   "protein_g": 10,
+   "fat_g": 13,
+   "carbs_g": 1,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "enjoying cheese in moderation brings rich flavor and a solid dose of calcium to your day"
+    },
+    {
+     "type": "suggestion",
+     "body": "pair your next cheese snack with apple slices or whole grain crackers for extra fiber"
+    }
+   ]
+  },
+  {
+   "dish": "almonds",
+   "text": "30 g of almonds",
+   "valid": true,
+   "protein_g": 6,
+   "fat_g": 15,
+   "carbs_g": 6,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Almonds are a fantastic source of healthy fats and sustained energy for your day"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your almonds with an apple or some berries next time for a refreshing vitamin boost"
+    }
+   ]
+  },
+  {
+   "dish": "avocado",
+   "text": "150 g of raw avocado",
+   "valid": true,
+   "protein_g": 3,
+   "fat_g": 22,
+   "carbs_g": 13,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Avocado is a great source of healthy fats that keep your energy stable and support heart health"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your avocado with sliced turkey breast or cottage cheese to add lean protein next time"
+    }
+   ]
+  },
+  {
+   "dish": "beef",
+   "text": "150 g of pan-broiled ground beef patty, 85% lean",
+   "valid": true,
+   "protein_g": 36,
+   "fat_g": 27,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "This protein-packed meal is a fantastic choice for supporting your muscle recovery and strength"
+    },
+    {
+     "type": "suggestion",
+     "body": "Add roasted sweet potatoes or a side of steamed broccoli to round out your plate with vitamins"
+    }
+   ]
+  },
+  {
+   "dish": "yogurt",
+   "text": "170 g of plain nonfat Greek yogurt",
+   "valid": true,
+   "protein_g": 17,
+   "fat_g": 0,
+   "carbs_g": 6,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "You chose a protein packed option that keeps your energy stable and supports muscle recovery"
+    },
+    {
+     "type": "suggestion",
+     "body": "Stir in fresh berries or chopped walnuts next time to add fiber and healthy fats"
+    }
+   ]
+  },
+  {
+   "dish": "olive_oil",
+   "text": "14 g of olive oil",
+   "valid": true,
+   "protein_g": 0,
+   "fat_g": 14,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Using healthy fats like olive oil supports nutrient absorption and keeps your hormones balanced"
+    },
+    {
+     "type": "suggestion",
+     "body": "Pair your next meal with roasted vegetables or whole wheat bread to enjoy those healthy fats"
+    }
+   ]
+  },
+  {
+   "dish": "pizza",
+   "text": "1 slice of cheese pizza, 107 g",
+   "valid": true,
+   "protein_g": 12,
+   "fat_g": 10,
+   "carbs_g": 31,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "enjoying your favorite foods in moderation keeps your nutrition plan sustainable"
+    },
+    {
+     "type": "suggestion",
+     "body": "add a side salad with mixed greens and tomatoes next time for extra fiber"
+    }
+   ]
+  },
+  {
+   "dish": "fries",
+   "text": "117 g of french fries",
+   "valid": true,
+   "protein_g": 4,
+   "fat_g": 19,
+   "carbs_g": 47,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "enjoying your favorite foods in moderation helps keep your routine sustainable and balanced"
+    },
+    {
+     "type": "suggestion",
+     "body": "pair your next side with grilled chicken or a green salad to add protein and fiber"
+    }
+   ]
+  },
+  {
+   "dish": "water_low_kcal",
+   "text": "a cup of black coffee, 240 g",
+   "valid": true,
+   "protein_g": 0,
+   "fat_g": 0,
+   "carbs_g": 0,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "enjoying your black coffee is a great zero-calorie way to stay focused and alert"
+    }
+   ]
+  },
+  {
+   "dish": "lettuce_low_kcal",
+   "text": "30 g of lettuce",
+   "valid": true,
+   "protein_g": 1,
+   "fat_g": 0,
+   "carbs_g": 1,
+   "insights": [
+    {
+     "type": "reinforcement",
+     "body": "Adding fresh greens to your day is a simple way to get valuable micronutrients"
+    }
+   ]
+  },
+  {
+   "dish": "nonfood",
+   "text": "The meeting is at 3pm",
+   "valid": false,
+   "protein_g": 0,
+   "fat_g": 0,
+   "carbs_g": 0,
+   "insights": []
+  }
+ ]
+}

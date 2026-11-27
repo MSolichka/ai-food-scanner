@@ -1,0 +1,38 @@
+{
+ "t1": {
+  "n_inputs": 23,
+  "n_valid": 22,
+  "n_nonfood": 1,
+  "nonfood_ok": true,
+  "n_insights": 42,
+  "struct_ok": 22,
+  "viol": [],
+  "bad_len": 0,
+  "bad_dash": 0,
+  "bad_period": 0,
+  "bad_sentence": 0,
+  "ok_all": 42,
+  "k4": 1.0,
+  "struct_share": 1.0,
+  "avg_len": 99.0952380952381,
+  "max_len": 116
+ },
+ "t2": {
+  "n_inputs": 23,
+  "n_valid": 22,
+  "n_nonfood": 1,
+  "nonfood_ok": true,
+  "n_insights": 42,
+  "struct_ok": 22,
+  "viol": [],
+  "bad_len": 0,
+  "bad_dash": 0,
+  "bad_period": 0,
+  "bad_sentence": 17,
+  "ok_all": 25,
+  "k4": 0.5952380952380952,
+  "struct_share": 1.0,
+  "avg_len": 85.64285714285714,
+  "max_len": 99
+ }
+}
