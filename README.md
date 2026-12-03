@@ -16,16 +16,6 @@ Web application for recognizing food from photos and text descriptions. Powered 
 - **Backend** — Python, FastAPI, PydanticAI, Google Gemini
 - **Frontend** — React, TypeScript, Vite, Mantine UI, Framer Motion
 
-## Origin of the code
-
-This project is based on an earlier project, the repository `ai-food-recognition`
-(<https://github.com/Victoria1807/ai-food-recognition>), whose commit history lists
-Ostap Pankevych as the author. The backend was refactored for this thesis project:
-modules were split, classes, functions and variables were renamed, and the system
-prompt was reworded. The public API (`POST /estimate-macros`) and the overall logic
-are the same as in the original. Responses of the reworded prompt differ slightly
-from the original in some numeric values.
-
 The instructions below are for macOS and Linux.
 
 ---
