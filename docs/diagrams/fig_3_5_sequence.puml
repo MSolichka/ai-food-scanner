@@ -1,0 +1,34 @@
+@startuml
+!include common.iuml
+actor "Користувач" as U
+participant "Клієнт\n(React SPA)" as C
+participant "Сервер\n(FastAPI)" as S
+participant "GeminiClient\n(PydanticAI)" as G
+participant "Google\nGemini API" as M
+U -> C : вводить дані,\nнатискає «Проаналізувати»
+activate C
+C -> C : перетворює фото на JPEG/WebP;\nfileToBase64, формує content
+C -> S : POST /api/estimate-macros {content}
+activate S
+S -> S : перевірка схеми;\npick_response_language(content)
+S -> G : request_structured(\nModelAnswer, content,\nbuild_system_prompt(language))
+activate G
+G -> M : інструкція + фото / текст
+activate M
+M --> G : структурована відповідь (JSON)
+deactivate M
+G --> S : ModelAnswer (перевірена)
+deactivate G
+alt valid_meal = false
+  S --> C : 422 «No food detected…»
+  C --> U : повідомлення про помилку
+else їжу виявлено
+  S -> S : build_response(answer)
+  S --> C : 200, MacroEstimateResponse
+  deactivate S
+  C -> C : K = 4C + 4P + 9F
+  C --> U : картка результату
+end
+note over S, M : Некоректні вхідні дані: сервер повертає HTTP 422;\nзбій моделі (мережа, квота, ключ, невалідна відповідь): HTTP 502
+deactivate C
+@enduml

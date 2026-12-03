@@ -34,4 +34,4 @@ export const translations = {
 } as const
 
 export type Lang = keyof typeof translations
-export type T = typeof translations.en
+export type T = Record<keyof typeof translations.en, string>

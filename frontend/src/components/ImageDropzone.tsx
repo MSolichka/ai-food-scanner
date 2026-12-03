@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { Dropzone, IMAGE_MIME_TYPE } from '@mantine/dropzone'
 import { ActionIcon, Box, Image, Text, Stack } from '@mantine/core'
 import { IconPhoto, IconUpload, IconX } from '@tabler/icons-react'
-import { useLang } from '../LanguageContext'
+import { useLang } from '../languageStore'
 
 interface Props {
   image: File | null

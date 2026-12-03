@@ -13,5 +13,21 @@ All commands are run from this `experiments/` folder (project root must be on `P
 
 Run the model scripts with `GOOGLE_MODEL_NAME=gemini-3.1-flash-lite` (theta 1) and `gemini-3.5-flash-lite` (theta 2).
 
+## Tests and performance (thesis chapter 4)
+
+Gemini is replaced by a stub model, so no API calls are made. Run from the project root:
+
+```bash
+PYTHONPATH=.:experiments python experiments/test_api.py
+```
+
+```bash
+PYTHONPATH=.:experiments python experiments/perf.py
+```
+
+Results are written to `data/test_results.json` and `data/perf_results.json`.
+
+## Reference data
+
 `data/usda_index.json` holds the 20 USDA FoodData Central (SR Legacy, 2018-04) records used as references (per 100 g).
 Measured on 2026-11-26/28. Prices: Google Gemini API standard tier (see thesis, section 2.6).

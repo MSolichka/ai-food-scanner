@@ -39,6 +39,28 @@ function fileToBase64(file: File): Promise<string> {
   })
 }
 
+const PASSTHROUGH_TYPES = ['image/jpeg', 'image/webp']
+
+// The API accepts only JPEG and WebP, so other formats (PNG, GIF...) are re-encoded.
+async function toSupportedImage(file: File): Promise<File> {
+  if (PASSTHROUGH_TYPES.includes(file.type)) return file
+
+  const bitmap = await createImageBitmap(file)
+  const canvas = document.createElement('canvas')
+  canvas.width = bitmap.width
+  canvas.height = bitmap.height
+  const ctx = canvas.getContext('2d')
+  if (!ctx) throw new Error('Cannot process this image')
+  ctx.fillStyle = '#fff' // JPEG has no transparency
+  ctx.fillRect(0, 0, canvas.width, canvas.height)
+  ctx.drawImage(bitmap, 0, 0)
+  bitmap.close()
+
+  const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/jpeg', 0.9))
+  if (!blob) throw new Error('Cannot process this image')
+  return new File([blob], 'image.jpg', { type: 'image/jpeg' })
+}
+
 export async function estimateMacros(
   image: File | null,
   text: string,
@@ -46,9 +68,9 @@ export async function estimateMacros(
   const content: object[] = []
 
   if (image) {
-    const base64 = await fileToBase64(image)
-    const mediaType = image.type === 'image/webp' ? 'image/webp' : 'image/jpeg'
-    content.push({ image_base64: base64, media_type: mediaType })
+    const prepared = await toSupportedImage(image)
+    const base64 = await fileToBase64(prepared)
+    content.push({ image_base64: base64, media_type: prepared.type })
   }
 
   if (text.trim()) {

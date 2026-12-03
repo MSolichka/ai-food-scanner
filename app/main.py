@@ -1,3 +1,5 @@
+import logging
+
 from fastapi import FastAPI, HTTPException
 
 from app.agent import GeminiClient
@@ -6,6 +8,8 @@ from app.model_output import ModelAnswer
 from app.prompt import build_system_prompt
 from app.schemas import MacroEstimateRequest, MacroEstimateResponse
 from app.settings import config
+
+logger = logging.getLogger(__name__)
 
 app = FastAPI(title="AI Food Recognition")
 
@@ -18,11 +22,18 @@ gemini = GeminiClient(
 @app.post("/estimate-macros")
 async def estimate_macros(request: MacroEstimateRequest) -> MacroEstimateResponse:
     language = pick_response_language(request.content)
-    answer = await gemini.request_structured(
-        result_model=ModelAnswer,
-        parts=request.content,
-        instructions=build_system_prompt(language),
-    )
+    try:
+        answer = await gemini.request_structured(
+            result_model=ModelAnswer,
+            parts=request.content,
+            instructions=build_system_prompt(language),
+        )
+    except Exception as error:
+        logger.exception("Model request failed")
+        raise HTTPException(
+            status_code=502,
+            detail="The AI model is unavailable or returned an invalid answer.",
+        ) from error
 
     if not answer.valid_meal:
         raise HTTPException(

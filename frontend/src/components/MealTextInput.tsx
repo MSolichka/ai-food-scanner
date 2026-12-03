@@ -1,5 +1,5 @@
 import { Textarea } from '@mantine/core'
-import { useLang } from '../LanguageContext'
+import { useLang } from '../languageStore'
 
 interface Props {
   value: string

@@ -1,0 +1,136 @@
+[
+ {
+  "id": "T1",
+  "name": "Лише текстовий опис",
+  "expected": 200,
+  "got": 200,
+  "ok": true,
+  "model_called": true,
+  "body": "{\"title\":\"Cooked rice\",\"description\":\"A bowl of rice.\",\"estimated_grams\":200.0,\"macros_in_grams\":{\"carbs\":56,\"proteins\":5,\"fats\":1},\"ingredients\":[{\"name\":\"Cooked rice\",\"protein_g\":5,\"carbs_g\":56,\"fat_g\":1,\"weight_g\":200.0}],\"meal_insights\":[]}"
+ },
+ {
+  "id": "T2",
+  "name": "Лише фото (base64, JPEG)",
+  "expected": 200,
+  "got": 200,
+  "ok": true,
+  "model_called": true,
+  "body": "{\"title\":\"Cooked rice\",\"description\":\"A bowl of rice.\",\"estimated_grams\":200.0,\"macros_in_grams\":{\"carbs\":56,\"proteins\":5,\"fats\":1},\"ingredients\":[{\"name\":\"Cooked rice\",\"protein_g\":5,\"carbs_g\":56,\"fat_g\":1,\"weight_g\":200.0}],\"meal_insights\":[]}"
+ },
+ {
+  "id": "T3",
+  "name": "Фото разом із текстом",
+  "expected": 200,
+  "got": 200,
+  "ok": true,
+  "model_called": true,
+  "body": "{\"title\":\"Cooked rice\",\"description\":\"A bowl of rice.\",\"estimated_grams\":200.0,\"macros_in_grams\":{\"carbs\":56,\"proteins\":5,\"fats\":1},\"ingredients\":[{\"name\":\"Cooked rice\",\"protein_g\":5,\"carbs_g\":56,\"fat_g\":1,\"weight_g\":200.0}],\"meal_insights\":[]}"
+ },
+ {
+  "id": "T4",
+  "name": "Посилання на зображення",
+  "expected": 200,
+  "got": 200,
+  "ok": true,
+  "model_called": true,
+  "body": "{\"title\":\"Cooked rice\",\"description\":\"A bowl of rice.\",\"estimated_grams\":200.0,\"macros_in_grams\":{\"carbs\":56,\"proteins\":5,\"fats\":1},\"ingredients\":[{\"name\":\"Cooked rice\",\"protein_g\":5,\"carbs_g\":56,\"fat_g\":1,\"weight_g\":200.0}],\"meal_insights\":[]}"
+ },
+ {
+  "id": "T5",
+  "name": "Запит без їжі (valid_meal = false)",
+  "expected": 422,
+  "got": 422,
+  "ok": true,
+  "model_called": true,
+  "body": "{\"detail\":\"No food detected in the provided content.\"}"
+ },
+ {
+  "id": "T6",
+  "name": "Відсутнє поле content",
+  "expected": 422,
+  "got": 422,
+  "ok": true,
+  "model_called": false,
+  "body": "{\"detail\":[{\"type\":\"missing\",\"loc\":[\"body\",\"content\"],\"msg\":\"Field required\",\"input\":{}}]}"
+ },
+ {
+  "id": "T7",
+  "name": "Непідтримуваний тип зображення (PNG)",
+  "expected": 422,
+  "got": 422,
+  "ok": true,
+  "model_called": false,
+  "body": "{\"detail\":[{\"type\":\"missing\",\"loc\":[\"body\",\"content\",0,\"TextPart\",\"text\"],\"msg\":\"Field required\",\"input\":{\"image_base64\":\"/9j/4DAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMD"
+ },
+ {
+  "id": "T8",
+  "name": "Порожній список content",
+  "expected": 422,
+  "got": 422,
+  "ok": true,
+  "model_called": false,
+  "body": "{\"detail\":[{\"type\":\"too_short\",\"loc\":[\"body\",\"content\"],\"msg\":\"List should have at least 1 item after validation, not 0\",\"input\":[],\"ctx\":{\"field_type\":\"List\",\"min_length\":1,\"actual_length\":0}}]}"
+ },
+ {
+  "id": "T9",
+  "name": "Пошкоджений рядок base64",
+  "expected": 422,
+  "got": 422,
+  "ok": true,
+  "model_called": false,
+  "body": "{\"detail\":[{\"type\":\"missing\",\"loc\":[\"body\",\"content\",0,\"TextPart\",\"text\"],\"msg\":\"Field required\",\"input\":{\"image_base64\":\"abc\",\"media_type\":\"image/jpeg\"}},{\"type\":\"missing\",\"loc\":[\"body\",\"content\",0,\"ImageLinkPart\",\"image_url\"],\"msg\":\"Field required\",\"input\":{\"image_base64\":\"abc\",\"media_type\":\"image"
+ },
+ {
+  "id": "T10",
+  "name": "Від’ємне значення макронутрієнта від моделі",
+  "expected": 502,
+  "got": 502,
+  "ok": true,
+  "model_called": true,
+  "body": "{\"detail\":\"The AI model is unavailable or returned an invalid answer.\"}"
+ },
+ {
+  "id": "T11",
+  "name": "Модель недоступна",
+  "expected": 502,
+  "got": 502,
+  "ok": true,
+  "model_called": false,
+  "body": "{\"detail\":\"The AI model is unavailable or returned an invalid answer.\"}"
+ },
+ {
+  "id": "T12",
+  "name": "Мова: український текст",
+  "expected": "Ukrainian",
+  "got": "Ukrainian",
+  "ok": true
+ },
+ {
+  "id": "T13",
+  "name": "Мова: англійський текст",
+  "expected": "English",
+  "got": "English",
+  "ok": true
+ },
+ {
+  "id": "T14",
+  "name": "Мова: запит лише з фото",
+  "expected": "Ukrainian",
+  "got": "Ukrainian",
+  "ok": true
+ },
+ {
+  "id": "T15",
+  "name": "Модель не повернула інгредієнтів",
+  "expected": "1 інгредієнт = вся страва",
+  "got": 1,
+  "ok": true
+ },
+ {
+  "id": "T16",
+  "name": "Метод GET замість POST",
+  "expected": 405,
+  "got": 405,
+  "ok": true
+ }
+]

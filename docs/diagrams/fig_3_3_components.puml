@@ -1,0 +1,39 @@
+@startuml
+!include common.iuml
+!pragma layout smetana
+rectangle "Клієнтська частина (React, TypeScript)" {
+  component "main.tsx" as main
+  component "App.tsx" as app
+  component "LanguageContext,\nlanguageStore\n+ translations" as lang
+  component "ImageDropzone" as dz
+  component "MealTextInput" as txt
+  component "MealResult" as res
+  component "api.ts" as api
+  main --> app
+  app ..> lang
+  app --> dz
+  app --> txt
+  app --> res
+  app --> api
+}
+rectangle "Серверна частина (FastAPI)" {
+  component "main.py\nPOST /estimate-macros" as smain
+  component "prompt.py\n(build_system_prompt)" as prompt
+  component "schemas.py" as schemas
+  component "meal_service.py" as service
+  component "model_output.py\n(ModelAnswer)" as mout
+  component "agent.py\n(GeminiClient)" as agent
+  component "settings.py" as settings
+  smain --> prompt
+  smain --> schemas
+  smain --> service
+  smain --> mout
+  smain --> agent
+  smain ..> settings
+}
+component "PydanticAI" as pai
+cloud "Google Gemini API" as gem
+api --> smain : HTTP, JSON
+agent --> pai
+pai --> gem : HTTPS
+@enduml

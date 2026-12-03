@@ -1,0 +1,57 @@
+@startuml
+!include common.iuml
+!pragma layout smetana
+class MacroEstimateRequest {
+  +content: list[InputPart]
+}
+note right of MacroEstimateRequest
+  InputPart =
+  TextPart | ImageLinkPart |
+  ImageInlinePart
+end note
+class TextPart {
+  +text: str
+}
+class ImageLinkPart {
+  +image_url: str
+}
+class ImageInlinePart {
+  +image_base64: str
+  +media_type: str
+}
+MacroEstimateRequest o-- TextPart
+MacroEstimateRequest o-- ImageLinkPart
+MacroEstimateRequest o-- ImageInlinePart
+class MacroEstimateResponse {
+  +title: str
+  +description: str
+  +estimated_grams: float
+  +macros_in_grams: MacroTotals
+  +ingredients: list[IngredientItem]
+  +meal_insights: list[Insight]
+}
+class MacroTotals {
+  +carbs: int
+  +proteins: int
+  +fats: int
+}
+class IngredientItem {
+  +name: str
+  +protein_g: int
+  +carbs_g: int
+  +fat_g: int
+  +weight_g: float
+}
+class Insight {
+  +type: InsightKind
+  +body: str
+}
+enum InsightKind {
+  reinforcement
+  suggestion
+}
+MacroEstimateResponse *-- MacroTotals
+MacroEstimateResponse *-- IngredientItem
+MacroEstimateResponse *-- Insight
+Insight --> InsightKind
+@enduml

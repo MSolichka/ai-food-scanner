@@ -1,13 +1,6 @@
-import { createContext, useContext, useState, type ReactNode } from 'react'
-import { translations, type Lang, type T } from './translations'
-
-interface LanguageContextValue {
-  lang: Lang
-  t: T
-  toggle: () => void
-}
-
-const LanguageContext = createContext<LanguageContextValue | null>(null)
+import { useState, type ReactNode } from 'react'
+import { LanguageContext } from './languageStore'
+import { translations, type Lang } from './translations'
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLang] = useState<Lang>('uk')
@@ -18,10 +11,4 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       {children}
     </LanguageContext.Provider>
   )
-}
-
-export function useLang() {
-  const ctx = useContext(LanguageContext)
-  if (!ctx) throw new Error('useLang must be used inside LanguageProvider')
-  return ctx
 }

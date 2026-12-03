@@ -1,8 +1,8 @@
 import { type ReactNode, useMemo } from 'react'
 import { Badge, Card, Divider, Group, Image, Paper, RingProgress, Stack, Text, Title } from '@mantine/core'
-import { IconBulb, IconDroplet, IconLeaf, IconMeat, IconWheat } from '@tabler/icons-react'
+import { IconDroplet, IconMeat, IconWheat } from '@tabler/icons-react'
 import type { EstimateMacrosResponse } from '../api'
-import { useLang } from '../LanguageContext'
+import { useLang } from '../languageStore'
 
 interface Props {
   result: EstimateMacrosResponse
@@ -11,7 +11,7 @@ interface Props {
 
 export function MealResult({ result, image }: Props) {
   const { t } = useLang()
-  const { title, description, estimated_grams, macros_in_grams, ingredients, meal_insights } = result
+  const { title, description, estimated_grams, macros_in_grams } = result
   const { carbs, proteins, fats } = macros_in_grams
   const imageUrl = useMemo(() => image ? URL.createObjectURL(image) : null, [image])
 
@@ -69,12 +69,12 @@ export function MealResult({ result, image }: Props) {
         </Group>
 
         {/* Ingredients — hidden in v1, uncomment for v2
-        {ingredients.length > 0 && (
+        {result.ingredients.length > 0 && (
           <>
             <Divider />
             <Stack gap={6}>
               <Text size="xs" fw={600} tt="uppercase" c="dimmed">{t.ingredients}</Text>
-              {ingredients.map((ing, i) => (
+              {result.ingredients.map((ing, i) => (
                 <Stack key={i} gap={2}>
                   <Group justify="space-between">
                     <Text size="sm" fw={500}>{ing.name}</Text>
@@ -101,12 +101,12 @@ export function MealResult({ result, image }: Props) {
         )}
         */}
 
-        {/* Meal insights — hidden in v1, uncomment for v2
-        {meal_insights.length > 0 && (
+        {/* Meal insights — hidden in v1, uncomment for v2 (import InsightCard)
+        {result.meal_insights.length > 0 && (
           <>
             <Divider />
             <Stack gap="xs">
-              {meal_insights.map((insight, i) => (
+              {result.meal_insights.map((insight, i) => (
                 <InsightCard key={i} type={insight.type} body={insight.body} />
               ))}
             </Stack>
@@ -143,28 +143,5 @@ function MacroRing({ label, grams, pct, color, icon }: {
         <Text size="xs" c="dimmed">{label}</Text>
       </Group>
     </Stack>
-  )
-}
-
-function InsightCard({ type, body }: { type: string; body: string }) {
-  const isReinforcement = type === 'reinforcement'
-  return (
-    <Paper
-      p="sm"
-      radius="md"
-      style={{
-        background: isReinforcement
-          ? 'color-mix(in srgb, var(--mantine-color-teal-9) 40%, transparent)'
-          : 'color-mix(in srgb, var(--mantine-color-blue-9) 40%, transparent)',
-      }}
-    >
-      <Group gap="xs" wrap="nowrap" align="flex-start">
-        {isReinforcement
-          ? <IconLeaf size={16} color="var(--mantine-color-teal-4)" style={{ marginTop: 2, flexShrink: 0 }} />
-          : <IconBulb size={16} color="var(--mantine-color-blue-4)" style={{ marginTop: 2, flexShrink: 0 }} />
-        }
-        <Text size="sm">{body}</Text>
-      </Group>
-    </Paper>
   )
 }

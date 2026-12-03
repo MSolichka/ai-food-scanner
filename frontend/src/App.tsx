@@ -1,13 +1,13 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Button, Container, Group, SegmentedControl, Skeleton, Stack, Text, Title } from '@mantine/core'
+import { Button, Container, Skeleton, Stack, Text, Title } from '@mantine/core'
 import { notifications } from '@mantine/notifications'
 import { IconScan, IconRefresh } from '@tabler/icons-react'
 import { estimateMacros, type EstimateMacrosResponse } from './api'
 import { ImageDropzone } from './components/ImageDropzone'
 import { MealTextInput } from './components/MealTextInput'
 import { MealResult } from './components/MealResult'
-import { useLang } from './LanguageContext'
+import { useLang } from './languageStore'
 
 export default function App() {
   const { t /* , lang, toggle — uncomment for v2 language switcher */ } = useLang()
@@ -47,7 +47,7 @@ export default function App() {
 
         {/* Header */}
         <Stack align="center" gap={4}>
-          {/* Language switcher — hidden in v1, uncomment for v2
+          {/* Language switcher — hidden in v1, uncomment for v2 (import Group, SegmentedControl)
           <Group w="100%" justify="flex-end">
             <SegmentedControl
               size="xs"

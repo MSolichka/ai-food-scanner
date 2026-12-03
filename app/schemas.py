@@ -1,9 +1,11 @@
 """Pydantic models describing the public API of the service."""
 
+import base64
+import binascii
 from enum import Enum
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 NonNegativeInt = Annotated[int, Field(ge=0)]
 NonNegativeFloat = Annotated[float, Field(ge=0)]
@@ -36,12 +38,23 @@ class ImageInlinePart(BaseModel):
     image_base64: str
     media_type: Literal["image/webp", "image/jpeg"]
 
+    @field_validator("image_base64")
+    @classmethod
+    def _must_be_base64(cls, value: str) -> str:
+        try:
+            decoded = base64.b64decode(value, validate=True)
+        except (binascii.Error, ValueError) as error:
+            raise ValueError("image_base64 is not a valid base64 string") from error
+        if not decoded:
+            raise ValueError("image_base64 is empty")
+        return value
+
 
 InputPart = TextPart | ImageLinkPart | ImageInlinePart
 
 
 class MacroEstimateRequest(BaseModel):
-    content: list[InputPart]
+    content: list[InputPart] = Field(min_length=1)
 
 
 # ---------------------------------------------------------------------------
